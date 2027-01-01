@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:string",
+    "C": "minecraft:cod"
+  },
+  "pattern": ["S S", "C C"],
+  "result": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {"text": "Flying Fish Boots", "color": "aqua", "italic": false},
+      "minecraft:custom_data": "{flying_fish_boots:1b}",
+      "minecraft:custom_model_data": {"strings": ["flying_fish_boots"]},
+      "minecraft:dyed_color": 10403551,
+      "minecraft:equippable": {
+        "slot": "feet",
+        "equip_sound": "minecraft:item.armor.equip_leather",
+        "asset_id": "flyingfishboots:flying_fish"
+      }
+    }
+  }
+}
