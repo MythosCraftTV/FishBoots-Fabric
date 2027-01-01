@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "minecraft:cod"}]}
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {"recipe": "flyingfishboots:flying_fish_boots"}
+    }
+  },
+  "requirements": [["has_cod", "has_recipe"]],
+  "rewards": {"recipes": ["flyingfishboots:flying_fish_boots"]}
+}
